@@ -4,8 +4,8 @@ Welcome to the Rescue-Rage wiki!
 | W  | Mo              | Tu       | We       | Th         | Fr       | Sa     | Su  |
 |----|-----------------|----------|----------|------------|----------|--------|-----|
 | 16 |                 | Algo     | CBS      | AI<Br>Algo | AI       |        |     |
-| 17 |                 | Algo     | CBS      | AI         | AI       | [AI]() |     |
-| 18 |                 | Algo     |          | AI<Br>Algo | AI       |        |     |
+| 17 |                 | Algo     |          | AI         | AI       | [AI]() |     |
+| 18 |                 | Algo     | CBS      | AI<Br>Algo | AI       |        |     |
 | 19 | [CBS]()         | Algo     |          |            |          |        |     |
 | 20 | [PRO Jan]()     | Algo     |          | Algo       |          |        |     |
 | 21 |                 |          |          |            |          |        |     |
