@@ -1,6 +1,6 @@
 Welcome to the Rescue-Rage wiki!
 
-Remaining time calendar
+### Remaining time calendar
 | W  | Mo              | Tu       | We       | Th         | Fr       | Sa     | Su  |
 |----|-----------------|----------|----------|------------|----------|--------|-----|
 | 16 |                 | Algo     | CBS      | AI<Br>Algo | AI       |        |     |
@@ -18,7 +18,9 @@ Exam
 | 24 | [CBS?]()        | [CBS?]() |          |            | [AI]()   |        |     |
 | 25 | [Algo]()        |          |          | [PRO?]()   | [PRO?]() |        |     |
 
-Suggestions for resource allocation
+### Suggestions for resource allocation
+
+Meetings Monday, Wednesday and Friday 
 | W  | Todo                           |
 |----|--------------------------------|
 | 16 | Implementation                 |
