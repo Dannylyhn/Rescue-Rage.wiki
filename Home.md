@@ -3,7 +3,6 @@ Welcome to the Rescue-Rage wiki!
 ### Remaining time calendar
 | W  | Mo              | Tu       | We       | Th         | Fr       | Sa     | Su  |
 |----|-----------------|----------|----------|------------|----------|--------|-----|
-| 18 |                 | Algo     | CBS      | AI<Br>Algo | AI       |        |     |
 | 19 | [CBS]()         | Algo     |          |            |          |        |     |
 | 20 | [PRO Jan]()     | Algo     |          | Algo       |          |        |     |
 | 21 |                 |          |          |            |          |        |     |
@@ -21,7 +20,6 @@ Exam
 Meetings Monday, Wednesday, and Friday 
 | W  | Todo                           |
 |----|--------------------------------|
-| 18 | Implementation                 |
 | 19 | Visuals + Audio / Verification |
 | 20 | Verification / Rapport         |
 | 21 | Rapport                        |
